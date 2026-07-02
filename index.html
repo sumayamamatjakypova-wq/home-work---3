@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="chat-header">
+            <div class="header-left">
+                <div class="avatar">R</div>
+                <div class="header-info">
+                    <h2>Rayan Gosling</h2>
+                    <span id="chat-status" class="status online">в сети</span>
+                </div>
+            </div>
+        </header>
+        
+        <main id="chat-window" class="chat-window"></main>
+        
+        <footer class="chat-footer">
+            <span id="error-toast" class="error-toast"></span>
+            
+            <div class="input-area">
+
+            </div>
+            <input
+                    id="message-input"
+                    type="text"
+                    placeholder="Введите сообщение..."
+                />
+                <button id="send-button">Отправить</button>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="./main.js"></script>
+</body>
+</html>
